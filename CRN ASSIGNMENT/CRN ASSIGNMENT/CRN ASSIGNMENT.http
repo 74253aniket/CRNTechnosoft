@@ -1,0 +1,6 @@
+@CRN_ASSIGNMENT_HostAddress = http://localhost:5064
+
+GET {{CRN_ASSIGNMENT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
